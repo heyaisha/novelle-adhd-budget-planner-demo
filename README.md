@@ -1,8 +1,9 @@
-# Novelle ADHD Budget Planner
+# ✨ Novelle ADHD Budget Planner
 
 A simple, ADHD-friendly budget planner designed to help you manage your money with clarity and ease.
 
-## Features
+## 🌟 Features
+
 - Daily safe-to-spend overview
 - Income and expense tracking
 - Budget planning
@@ -11,16 +12,20 @@ A simple, ADHD-friendly budget planner designed to help you manage your money wi
 - Calendar and financial forecasts
 - Offline functionality
 
-## Demo
+## 🌐 Demo
+
 This repository contains the demo version of Novelle ADHD Budget Planner.
 
-## How to Use
+## 🚀 How to Use
+
 Open the HTML file in your web browser to explore the app.
 
-## Contact
+## ✉️ Contact
+
 For questions or feedback about the demo, please contact:
 
-aisha.aysha216@gmail.com
+[aisha.aysha216@gmail.com](mailto:aisha.aysha216@gmail.com)
 
-## Note
+## 📝 Note
+
 This is a demo version. The full version is available separately.
